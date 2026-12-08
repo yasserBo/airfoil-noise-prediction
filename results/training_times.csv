@@ -1,0 +1,4 @@
+model,training_seconds
+Linear Regression,0.0033400000538676977
+Random Forest,0.6544224000535905
+"Neural Network (32, 32)",16.331319499993697
